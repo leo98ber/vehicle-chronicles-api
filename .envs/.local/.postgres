@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=vehicle_chronicles_api
+POSTGRES_USER=SMOqxjYqSmnmPOnatfyuxCYzWJSSSVIm
+POSTGRES_PASSWORD=nyGSadi6ZAVsWZDfWoVqK4yvonJN6m5xtUK3SQinn2kmyErJOE8QGDSCLNR8llIt
